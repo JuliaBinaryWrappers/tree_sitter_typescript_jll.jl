@@ -1,113 +1,160 @@
 [[tree_sitter_typescript]]
 arch = "aarch64"
-git-tree-sha1 = "48510b2e6cb1bfe97e6c1f0c295a51da9dfd2a27"
-libc = "glibc"
-os = "linux"
-
-    [[tree_sitter_typescript.download]]
-    sha256 = "8d2b9ddb216e888c1b041debe70da08682f6574a5510fd441d215cd70a5a748f"
-    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_typescript_jll.jl/releases/download/tree_sitter_typescript-v0.16.2+0/tree_sitter_typescript.v0.16.2.aarch64-linux-gnu.tar.gz"
-[[tree_sitter_typescript]]
-arch = "aarch64"
-git-tree-sha1 = "7d75eafc22de4791ae4dab2eba909aa66f0dcbc2"
-libc = "musl"
-os = "linux"
-
-    [[tree_sitter_typescript.download]]
-    sha256 = "d9e3f1a54fdc0a11b3cf65309a3866aa9afddb9970b57a5b45019d1540f48554"
-    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_typescript_jll.jl/releases/download/tree_sitter_typescript-v0.16.2+0/tree_sitter_typescript.v0.16.2.aarch64-linux-musl.tar.gz"
-[[tree_sitter_typescript]]
-arch = "armv7l"
-git-tree-sha1 = "fee6fb12163a591ae801747512d8327863f49e73"
-libc = "glibc"
-os = "linux"
-
-    [[tree_sitter_typescript.download]]
-    sha256 = "26bfd256daf98862707bc12bac046726cac65c3c1c8b1c4a847f111e8a51059a"
-    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_typescript_jll.jl/releases/download/tree_sitter_typescript-v0.16.2+0/tree_sitter_typescript.v0.16.2.armv7l-linux-gnueabihf.tar.gz"
-[[tree_sitter_typescript]]
-arch = "armv7l"
-git-tree-sha1 = "ef5e83de5d6319f5465fe88809dc423996630eee"
-libc = "musl"
-os = "linux"
-
-    [[tree_sitter_typescript.download]]
-    sha256 = "a2e3855c07c0e4b25c2fe36bed7d2f1ea21a9437b80d2942ec65fe7306f22ba1"
-    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_typescript_jll.jl/releases/download/tree_sitter_typescript-v0.16.2+0/tree_sitter_typescript.v0.16.2.armv7l-linux-musleabihf.tar.gz"
-[[tree_sitter_typescript]]
-arch = "i686"
-git-tree-sha1 = "fad8c782dd8d69971bc296d126479d9ba3f402f6"
-libc = "glibc"
-os = "linux"
-
-    [[tree_sitter_typescript.download]]
-    sha256 = "814c73456fc8a6a68693aedcffda4c08a4a919497b94faa2048da2fe4b11fb9f"
-    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_typescript_jll.jl/releases/download/tree_sitter_typescript-v0.16.2+0/tree_sitter_typescript.v0.16.2.i686-linux-gnu.tar.gz"
-[[tree_sitter_typescript]]
-arch = "i686"
-git-tree-sha1 = "c5c5e2d1540b3b0d416efdae4ac5498402b357e7"
-libc = "musl"
-os = "linux"
-
-    [[tree_sitter_typescript.download]]
-    sha256 = "b2f804e3f438e627aa4ee1ff4d5a752f38022a035028ce97a3c8ba1ad62c2add"
-    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_typescript_jll.jl/releases/download/tree_sitter_typescript-v0.16.2+0/tree_sitter_typescript.v0.16.2.i686-linux-musl.tar.gz"
-[[tree_sitter_typescript]]
-arch = "i686"
-git-tree-sha1 = "435761d3945c4231c94d905d336a643c6964960e"
-os = "windows"
-
-    [[tree_sitter_typescript.download]]
-    sha256 = "cd7ab80bf5359cd36818d9dca24173efa3819a4411eaecaeaeaf4ee48c7b5816"
-    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_typescript_jll.jl/releases/download/tree_sitter_typescript-v0.16.2+0/tree_sitter_typescript.v0.16.2.i686-w64-mingw32.tar.gz"
-[[tree_sitter_typescript]]
-arch = "powerpc64le"
-git-tree-sha1 = "fbdb96f087ef2b424f45c74511a0c3ecba447fe3"
-libc = "glibc"
-os = "linux"
-
-    [[tree_sitter_typescript.download]]
-    sha256 = "d117bcf59f0b20e72bfd1c8c65ee0db920e625f9d5657cc99ed995ebbf3740cd"
-    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_typescript_jll.jl/releases/download/tree_sitter_typescript-v0.16.2+0/tree_sitter_typescript.v0.16.2.powerpc64le-linux-gnu.tar.gz"
-[[tree_sitter_typescript]]
-arch = "x86_64"
-git-tree-sha1 = "7e289b07b1442a3cfc229ead8a80056e7804f9fa"
+git-tree-sha1 = "3193bb76acf96efbd307ff9ecf10dd1297c02bf9"
 os = "macos"
 
     [[tree_sitter_typescript.download]]
-    sha256 = "8ed421365b64d9b902e3dc26244045c654d2873b07befb6248292b8274877db4"
-    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_typescript_jll.jl/releases/download/tree_sitter_typescript-v0.16.2+0/tree_sitter_typescript.v0.16.2.x86_64-apple-darwin14.tar.gz"
+    sha256 = "e2fdad710c5fe2d3e28364659910e9cdf0d683239ecfd3b4e19a011248f6af9b"
+    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_typescript_jll.jl/releases/download/tree_sitter_typescript-v0.23.2+0/tree_sitter_typescript.v0.23.2.aarch64-apple-darwin.tar.gz"
 [[tree_sitter_typescript]]
-arch = "x86_64"
-git-tree-sha1 = "f51affe9ecb52d1d1161dad7e0536bdbd048bf7c"
+arch = "aarch64"
+git-tree-sha1 = "081adbe8c235faf848e48f1e900c3875c3013c9d"
 libc = "glibc"
 os = "linux"
 
     [[tree_sitter_typescript.download]]
-    sha256 = "a88657b465c5dc474d982ffee1c181a7cbbc242e9e4fa60b10ff88f01d55fa3f"
-    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_typescript_jll.jl/releases/download/tree_sitter_typescript-v0.16.2+0/tree_sitter_typescript.v0.16.2.x86_64-linux-gnu.tar.gz"
+    sha256 = "6255fff15a92771c592c969a1f89d7c615bfe4ec44d9afbcb7fd3b02b01335a1"
+    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_typescript_jll.jl/releases/download/tree_sitter_typescript-v0.23.2+0/tree_sitter_typescript.v0.23.2.aarch64-linux-gnu.tar.gz"
 [[tree_sitter_typescript]]
-arch = "x86_64"
-git-tree-sha1 = "e5e6129d91f82484d052594fb7f875ec63bc4034"
+arch = "aarch64"
+git-tree-sha1 = "a2e7518989f48cb43662b645c6853b0112a7c786"
 libc = "musl"
 os = "linux"
 
     [[tree_sitter_typescript.download]]
-    sha256 = "ce654b5c87da86d64863c1813ba07ef563adf61bc78c52ca9901b2c89c402e4e"
-    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_typescript_jll.jl/releases/download/tree_sitter_typescript-v0.16.2+0/tree_sitter_typescript.v0.16.2.x86_64-linux-musl.tar.gz"
+    sha256 = "c33b3d367afdc192645b90e38891c743511c337b16aaaae8000d7c9484b1fdfc"
+    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_typescript_jll.jl/releases/download/tree_sitter_typescript-v0.23.2+0/tree_sitter_typescript.v0.23.2.aarch64-linux-musl.tar.gz"
 [[tree_sitter_typescript]]
-arch = "x86_64"
-git-tree-sha1 = "6e8e83ae773d8040d5e847e0847cbc7e031b5b8c"
+arch = "aarch64"
+git-tree-sha1 = "50e4f40fbd577ae29ae9081babea14a08f771b53"
 os = "freebsd"
 
     [[tree_sitter_typescript.download]]
-    sha256 = "6146a6b194c94908a2ab83a4b4a34552ad5cc7bd79b36eebd254499ec31c1b2e"
-    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_typescript_jll.jl/releases/download/tree_sitter_typescript-v0.16.2+0/tree_sitter_typescript.v0.16.2.x86_64-unknown-freebsd11.1.tar.gz"
+    sha256 = "7d6de2f8087a4ce52212c1990c4c5005da4c31ad042df8fb0f0a36502aecb85f"
+    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_typescript_jll.jl/releases/download/tree_sitter_typescript-v0.23.2+0/tree_sitter_typescript.v0.23.2.aarch64-unknown-freebsd.tar.gz"
 [[tree_sitter_typescript]]
-arch = "x86_64"
-git-tree-sha1 = "819519806644be300be95087de2bcfafc5770a4b"
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "c7b716a655ef24906f11fa286c8fe60e2d774c64"
+libc = "glibc"
+os = "linux"
+
+    [[tree_sitter_typescript.download]]
+    sha256 = "e22e164a59f880d249c5de2092116bd4b5ba7f4ecb2a5c66d44a2c12aaa85139"
+    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_typescript_jll.jl/releases/download/tree_sitter_typescript-v0.23.2+0/tree_sitter_typescript.v0.23.2.armv6l-linux-gnueabihf.tar.gz"
+[[tree_sitter_typescript]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "f09bc55b135b69692cf58e0c77c810b848afbdad"
+libc = "musl"
+os = "linux"
+
+    [[tree_sitter_typescript.download]]
+    sha256 = "11f179c913b0a767f908ab04d4d88fed55798da3d7139688d45e48b7420d6f65"
+    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_typescript_jll.jl/releases/download/tree_sitter_typescript-v0.23.2+0/tree_sitter_typescript.v0.23.2.armv6l-linux-musleabihf.tar.gz"
+[[tree_sitter_typescript]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "4934e4b483ab5e320124d4da73f6ab888dad1139"
+libc = "glibc"
+os = "linux"
+
+    [[tree_sitter_typescript.download]]
+    sha256 = "d94f13c231986048ad8e029fa2f3926ece4ea2bc3c9b65fec715efd298393ed4"
+    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_typescript_jll.jl/releases/download/tree_sitter_typescript-v0.23.2+0/tree_sitter_typescript.v0.23.2.armv7l-linux-gnueabihf.tar.gz"
+[[tree_sitter_typescript]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "ed62a63813760ae43a4ed6e04062bdd84d00f65d"
+libc = "musl"
+os = "linux"
+
+    [[tree_sitter_typescript.download]]
+    sha256 = "c55773a5d1b02d107566a8f86c52cd485181347def81a7127ff7643f5aeadb47"
+    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_typescript_jll.jl/releases/download/tree_sitter_typescript-v0.23.2+0/tree_sitter_typescript.v0.23.2.armv7l-linux-musleabihf.tar.gz"
+[[tree_sitter_typescript]]
+arch = "i686"
+git-tree-sha1 = "37555225f98bf4d39c1f3bce283a6b01b6199a3a"
+libc = "glibc"
+os = "linux"
+
+    [[tree_sitter_typescript.download]]
+    sha256 = "1c45ce781dd859a6415b7f87c2a5a46e0f3abe8cff64795f6a96fb3f573df790"
+    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_typescript_jll.jl/releases/download/tree_sitter_typescript-v0.23.2+0/tree_sitter_typescript.v0.23.2.i686-linux-gnu.tar.gz"
+[[tree_sitter_typescript]]
+arch = "i686"
+git-tree-sha1 = "8bd656db0b31880211af11cbc0ee973dd72f5da4"
+libc = "musl"
+os = "linux"
+
+    [[tree_sitter_typescript.download]]
+    sha256 = "e24a1552c0b3f50a45b4805ba43f7cdff15e52be0734f6f272c687dd26aba36b"
+    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_typescript_jll.jl/releases/download/tree_sitter_typescript-v0.23.2+0/tree_sitter_typescript.v0.23.2.i686-linux-musl.tar.gz"
+[[tree_sitter_typescript]]
+arch = "i686"
+git-tree-sha1 = "de1c1dab558cb9de38121f0750cc70c504dddff7"
 os = "windows"
 
     [[tree_sitter_typescript.download]]
-    sha256 = "74a1127d971f7d062379fd098e27f65271040f084d07555ebf4c9dc348b55850"
-    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_typescript_jll.jl/releases/download/tree_sitter_typescript-v0.16.2+0/tree_sitter_typescript.v0.16.2.x86_64-w64-mingw32.tar.gz"
+    sha256 = "f85361ef65f52f8556427cf384d27e14f9d7cb44dab113ee83bcdcbfd0e0ff2d"
+    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_typescript_jll.jl/releases/download/tree_sitter_typescript-v0.23.2+0/tree_sitter_typescript.v0.23.2.i686-w64-mingw32.tar.gz"
+[[tree_sitter_typescript]]
+arch = "powerpc64le"
+git-tree-sha1 = "e9fe670cac15d0e4fbca94b8d50bd730fce0d3d9"
+libc = "glibc"
+os = "linux"
+
+    [[tree_sitter_typescript.download]]
+    sha256 = "71dbfcba48aeb8cde6a5f28443860a8732bd8011846bf533b71aa8d51fef6cc5"
+    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_typescript_jll.jl/releases/download/tree_sitter_typescript-v0.23.2+0/tree_sitter_typescript.v0.23.2.powerpc64le-linux-gnu.tar.gz"
+[[tree_sitter_typescript]]
+arch = "riscv64"
+git-tree-sha1 = "53f40c65e243ff6de9c0d246bc3981e88186cc9b"
+libc = "glibc"
+os = "linux"
+
+    [[tree_sitter_typescript.download]]
+    sha256 = "5886259480b7e7765c324498abbeb9eddc7cebebe41f486d3d8369d935f2d982"
+    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_typescript_jll.jl/releases/download/tree_sitter_typescript-v0.23.2+0/tree_sitter_typescript.v0.23.2.riscv64-linux-gnu.tar.gz"
+[[tree_sitter_typescript]]
+arch = "x86_64"
+git-tree-sha1 = "37c2576ae959d21ceb178e97363e103b5118169d"
+os = "macos"
+
+    [[tree_sitter_typescript.download]]
+    sha256 = "749c771f6dfc786a7ee29a7d588ff5f002f22d27ce53e818b65fdd0c95913461"
+    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_typescript_jll.jl/releases/download/tree_sitter_typescript-v0.23.2+0/tree_sitter_typescript.v0.23.2.x86_64-apple-darwin.tar.gz"
+[[tree_sitter_typescript]]
+arch = "x86_64"
+git-tree-sha1 = "1e63edcff52822375b014173a192cd8267e34bfb"
+libc = "glibc"
+os = "linux"
+
+    [[tree_sitter_typescript.download]]
+    sha256 = "d1dfde5319ce5049708b5bf152cbe2625c62ba107be8d2c65237e007b5555c38"
+    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_typescript_jll.jl/releases/download/tree_sitter_typescript-v0.23.2+0/tree_sitter_typescript.v0.23.2.x86_64-linux-gnu.tar.gz"
+[[tree_sitter_typescript]]
+arch = "x86_64"
+git-tree-sha1 = "98f1542c775c58f6eeef4c3f81fb5905e8e5c21c"
+libc = "musl"
+os = "linux"
+
+    [[tree_sitter_typescript.download]]
+    sha256 = "94774af48311083972b8402aa5d903251061f9c6a36d241a3dcd4fced858c215"
+    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_typescript_jll.jl/releases/download/tree_sitter_typescript-v0.23.2+0/tree_sitter_typescript.v0.23.2.x86_64-linux-musl.tar.gz"
+[[tree_sitter_typescript]]
+arch = "x86_64"
+git-tree-sha1 = "1a32062acc5ad4d889c81e0c6793f901d1207b1e"
+os = "freebsd"
+
+    [[tree_sitter_typescript.download]]
+    sha256 = "2bd030dad3debf24b0fa3d48795006bd6082b3ab893139d9213883b390a01398"
+    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_typescript_jll.jl/releases/download/tree_sitter_typescript-v0.23.2+0/tree_sitter_typescript.v0.23.2.x86_64-unknown-freebsd.tar.gz"
+[[tree_sitter_typescript]]
+arch = "x86_64"
+git-tree-sha1 = "b31d09c741a6905d72b3a63df2c4e802b4dda401"
+os = "windows"
+
+    [[tree_sitter_typescript.download]]
+    sha256 = "eac2c9e391ac3bf7c54b3b970bbee655526ba4d47ef60203c334ff38b3b4aa3e"
+    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_typescript_jll.jl/releases/download/tree_sitter_typescript-v0.23.2+0/tree_sitter_typescript.v0.23.2.x86_64-w64-mingw32.tar.gz"
